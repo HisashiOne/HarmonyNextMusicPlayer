@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "storeFile": "D:/Documents/mvsKeys/mvsp12.p12",
+          "storePassword": "00000018912B7FB5AFB0469B433D18234CE35F12BC20A24C430700DD371405BEC6A0E81AFC983C99",
+          "keyAlias": "key0",
+          "keyPassword": "000000184999B2EAC9AF6787FA8D92E06B921CDA1AEB4643AC25FE46222955861B220DADFBB6B03C",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/Documents/mvsKeys/MVSDebugDebug.p7b",
+          "certpath": "D:/Documents/mvsKeys/mvstest.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.0(18)",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
